@@ -2,7 +2,7 @@
 
 Turn two CSV exports into a review queue. LedgerPair compares order and payment references and keeps ambiguous records out of the matched set.
 
-![Sample run with synthetic input](sample.png)
+![Sample run with synthetic input](ledgerpair-report-white.png)
 
 ## Run locally
 
