@@ -26,4 +26,4 @@ The sample has ten distinct references. Five match. The others cover a duplicate
 
 Designed for one payment per order, with in-memory indexes. Split payments and configurable matching rules are planned.
 
-Independent portfolio project in development. Built with AI assistance and synthetic examples. No client data or production credentials are included.
+Independent portfolio project in development. The examples use synthetic data. No client data or production credentials are included.
